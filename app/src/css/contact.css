@@ -1,0 +1,14 @@
+.contact {
+    background-color: #30cd2b;
+    height: 100%;
+}
+
+.contact.black {
+    background-color: #027777;
+    color: white;
+    border-color: grey;
+}
+
+.hidden {
+    display: none;
+}

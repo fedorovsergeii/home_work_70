@@ -1,0 +1,81 @@
+.cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: max(360px, 100%);
+}
+
+.catalog {
+    padding-inline: min(60px, 3%);
+}
+
+.filter {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    margin-block: 20px;
+    justify-content: start;
+    padding-left: 50px;
+    gap: 40px;
+    font-size: 20px;
+
+    button {
+        height: 30px;
+        width: 150px;
+        text-align: center;
+        font-size: 20px;
+        border-radius: 3px;
+        box-shadow: 5px 5px 5px black;
+    }
+}
+
+.btnCategory {
+    background-color: #2285f7;
+}
+
+.btnCategory.black {
+    color: black;
+    background-color: darkgrey;
+    box-shadow: 5px 5px 5px #605f5f;
+}
+
+
+
+
+.filter-select {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.categories-list {
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+}
+
+@media screen and (max-width: 1000px){
+    .filter-select {
+        flex-direction: column;
+        gap: 5px;
+    }
+    .categories-list {
+        flex-direction: column;
+        align-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
+
+@media screen and (max-width: 600px){
+    .filter {
+        flex-direction: column;
+        align-content: center;
+        flex-wrap: wrap;
+        gap:10px;
+        padding: 0;
+        width: 100%;
+    }
+}

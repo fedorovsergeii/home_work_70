@@ -1,0 +1,19 @@
+
+p {
+    font-size: 24px;
+    text-align: center;
+}
+
+.home_img {
+    width: 90%;
+}
+
+.home {
+    background-color: #b675d5;
+}
+
+.home.black {
+    background: #9ca3af;
+    color: #05348f;
+    border-color: #0D0AB6;
+}

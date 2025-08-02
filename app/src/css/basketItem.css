@@ -1,0 +1,82 @@
+.basket_item {
+    display: grid;
+    grid-template-columns: 80px 1fr 60px 80px 25px;
+    align-items: center;
+    height: 70px;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    padding-inline: 3px;
+    border-radius: 5px;
+    background-color: lightblue;
+}
+
+.basket_item.black {
+    background-color: darkblue;
+    color: darkgrey;
+}
+
+
+.img_basket {
+    height: 65px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.basket_item button {
+    height: 30px;
+}
+
+.item_name {
+    font-size: 20px;
+    text-align: start;
+    padding-inline: 10px;
+    cursor: pointer;
+}
+
+.item_qty {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+    gap:5px;
+    background-color: #f4f4f4;
+    border-radius: 3px;
+
+    button {
+        background : none;
+        border: none;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+}
+
+.qty {
+    padding-top: 3px;
+}
+
+.btn_del {
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+
+@media screen  and (max-width: 800px) {
+    .basket_item {
+        height: 100%;
+    }
+}
+
+@media screen  and (max-width: 600px) {
+    .item_name {
+        font-size: 16px;
+        grid-column: 2 / 4;
+    }
+
+    .basket_item {
+        grid-template-columns: 80px 1fr 60px ;
+        grid-template-rows: auto;
+        grid-auto-flow: row;
+    }
+}
